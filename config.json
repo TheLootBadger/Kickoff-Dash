@@ -1,0 +1,69 @@
+{
+  "teams": [
+    {"key": "ari", "name": "Arizona Cardinals", "short": "Cardinals", "group": "NFL", "leagues": ["nfl"], "espn": "ari", "match": "^Arizona Cardinals$", "color": "#97233F",
+     "site": "https://www.azcardinals.com/", "shop": "https://europe2.nflshop.com/de/", "shopLabel": "NFL Shop Europe", "news": "\"Arizona Cardinals\"", "lang": "en-US"},
+    {"key": "chi", "name": "Chicago Bears", "short": "Bears", "group": "NFL", "leagues": ["nfl"], "espn": "chi", "match": "^Chicago Bears$", "color": "#1F2F5B",
+     "site": "https://www.chicagobears.com/", "shop": "https://europe2.nflshop.com/de/", "shopLabel": "NFL Shop Europe", "news": "\"Chicago Bears\"", "lang": "en-US"},
+    {"key": "jax", "name": "Jacksonville Jaguars", "short": "Jaguars", "group": "NFL", "leagues": ["nfl"], "espn": "jax", "match": "^Jacksonville Jaguars$", "color": "#006778",
+     "site": "https://www.jaguars.com/", "shop": "https://europe2.nflshop.com/de/", "shopLabel": "NFL Shop Europe", "news": "\"Jacksonville Jaguars\"", "lang": "en-US"},
+    {"key": "no", "name": "New Orleans Saints", "short": "Saints", "group": "NFL", "leagues": ["nfl"], "espn": "no", "match": "^New Orleans Saints$", "color": "#9F8958",
+     "site": "https://www.neworleanssaints.com/", "shop": "https://europe2.nflshop.com/de/", "shopLabel": "NFL Shop Europe", "news": "\"New Orleans Saints\"", "lang": "en-US"},
+
+    {"key": "kiel", "name": "Kiel Baltic Hurricanes", "short": "Kiel", "group": "Deutschland", "leagues": ["gfl"], "match": "Kiel", "color": "#0E7A3F",
+     "site": "https://www.baltic-hurricanes.de/", "shop": "https://shop.baltic-hurricanes.de/", "news": "\"Baltic Hurricanes\"", "lang": "de-DE"},
+    {"key": "elm", "name": "Elmshorn Fighting Pirates", "short": "Elmshorn", "group": "Deutschland", "leagues": ["gfl2"], "match": "Elmshorn", "color": "#B3121B", "newsOnly": true,
+     "site": "https://fighting-pirates.de/", "news": "\"Fighting Pirates\" Elmshorn", "lang": "de-DE"},
+    {"key": "pio", "name": "Hamburg Pioneers", "short": "Pioneers", "group": "Deutschland", "leagues": ["gfl2"], "match": "Hamburg Pioneers", "color": "#0B3D91", "newsOnly": true,
+     "site": "https://hamburg-pioneers.de/", "shop": "https://merch-and-more.de/hamburg-pioneers.html", "news": "\"Hamburg Pioneers\"", "lang": "de-DE"},
+
+    {"key": "storm", "name": "Nordic Storm", "short": "Nordic Storm", "group": "Europa", "leagues": ["efa", "afle"], "match": "Nordic Storm", "color": "#1C5FA8",
+     "news": "\"Nordic Storm\" football", "lang": "de-DE"},
+    {"key": "mus", "name": "Paris Musketeers", "short": "Musketeers", "group": "Europa", "leagues": ["efa"], "match": "Musketeers", "color": "#1B2A4A",
+     "site": "https://www.parismusketeers.com/", "shop": "https://shop.parismusketeers.com/", "news": "\"Paris Musketeers\"", "lang": "de-DE"},
+    {"key": "ham", "name": "Hamburg (AFLE)", "short": "Hamburg AFLE", "group": "Europa", "leagues": ["afle"], "match": "^Hamburg", "color": "#0A3A6B",
+     "site": "https://aflepro.com/", "siteLabel": "AFLE-Website", "news": "AFLE Hamburg Football", "lang": "de-DE"},
+
+    {"key": "cgy", "name": "Calgary Stampeders", "short": "Stampeders", "group": "CFL", "leagues": ["cfl"], "match": "Stampeders", "color": "#C8102E",
+     "site": "https://stampeders.com/", "shop": "https://cfl.ca/shop-your-team", "shopLabel": "CFL Shop", "news": "\"Calgary Stampeders\"", "lang": "en-CA"},
+    {"key": "mtl", "name": "Montreal Alouettes", "short": "Alouettes", "group": "CFL", "leagues": ["cfl"], "match": "Alouettes", "color": "#0B2240",
+     "site": "https://en.montrealalouettes.com/", "shop": "https://boutique.montrealalouettes.com/us/", "news": "\"Montreal Alouettes\"", "lang": "en-CA"},
+
+    {"key": "coll", "name": "Collingwood Magpies", "short": "Collingwood", "group": "AFL", "leagues": ["afl"], "match": "^Collingwood$", "color": "#2B2B2B",
+     "site": "https://www.collingwoodfc.com.au/", "shop": "https://shop.collingwoodfc.com.au/", "news": "Collingwood Magpies AFL", "lang": "en-AU"},
+    {"key": "fre", "name": "Fremantle Dockers", "short": "Fremantle", "group": "AFL", "leagues": ["afl"], "match": "^Fremantle$", "color": "#2A0D54",
+     "site": "https://www.fremantlefc.com.au/", "shop": "https://teamstore.fremantlefc.com.au/", "news": "Fremantle Dockers AFL", "lang": "en-AU"},
+    {"key": "adl", "name": "Adelaide Crows", "short": "Adelaide", "group": "AFL", "leagues": ["afl"], "match": "^Adelaide$", "color": "#002B5C",
+     "site": "https://www.afc.com.au/", "shop": "https://shop.afc.com.au/", "news": "Adelaide Crows AFL", "lang": "en-AU"}
+  ],
+
+  "leagues": [
+    {"id": "nfl", "name": "NFL", "region": "Nordamerika", "src": "espn", "sport": "nfl", "cols": ["gp", "w", "l", "t", "pfpa", "pct"], "filterMine": true,
+     "champ": "Seattle Seahawks", "champYear": "Super Bowl LX (Feb. 2026)"},
+    {"id": "ncaa", "name": "College Football", "region": "Nordamerika", "src": "ncaa", "cols": ["rec"],
+     "champ": "Indiana Hoosiers", "champYear": "Saison 2025 (CFP-Finale Jan. 2026)", "note": "Ranglisten statt Tabelle (ESPN)."},
+    {"id": "cfl", "name": "CFL", "region": "Nordamerika", "src": "cfl", "cols": ["gp", "w", "l", "t", "pfpa", "pts"],
+     "champ": "Edmonton Elks", "champYear": "113. Grey Cup (Nov. 2026)"},
+    {"id": "afl", "name": "AFL", "region": "Australien", "src": "squiggle", "cols": ["gp", "w", "l", "t", "pct100", "pts"],
+     "champ": "Brisbane Lions", "champYear": "Grand Final 2026"},
+    {"id": "gfl", "finalName": "GFL Bowl", "name": "GFL", "region": "Deutschland", "src": "kicker", "slug": "gfl", "table": "gfl/tabelle-divisions", "playoffs": "gfl-playoffs", "cols": ["gp", "w", "l", "t", "pct"],
+     "champ": "Dresden Monarchs", "champYear": "GFL Bowl 2026"},
+    {"id": "gfl2", "name": "GFL 2", "region": "Deutschland", "src": "gflinfo", "table": "gfl2/", "cols": ["gp", "w", "l", "t", "pfpa", "pct"],
+     "champ": "Krefeld Ravens", "champYear": "GFL 2 Bowl 2026", "note": "Tabelle von gfl.info. Einzelne Spiele lädt gfl.info nur per Skript nach – dafür gibt es hier keine Spielliste."},
+    {"id": "efa", "finalName": "EFA-Finale", "name": "EFA", "region": "Europa", "src": "kicker", "slug": "efa", "table": "efa/tabelle", "playoffs": "efa-playoffs", "cols": ["gp", "w", "l", "t", "pct"],
+     "champ": "Nordic Storm", "champYear": "2026"},
+    {"id": "afle", "finalName": "Gold Bowl", "name": "AFLE", "region": "Europa", "src": "kicker", "slug": "afle", "table": "afle/tabelle", "cols": ["gp", "w", "l", "t", "pct"],
+     "champ": "Vienna Vikings", "champYear": "Gold Bowl 2026", "note": "Hamburg steigt 2027 neu ein; Nordic Storm hat den Wechsel aus der EFA angekündigt (noch strittig)."}
+  ],
+
+  "players": [
+    {"espn": 4374302, "name": "Amon-Ra St. Brown"},
+    {"espn": 4695705, "name": "Marlin Klein"},
+    {"espn": 4685030, "name": "Brandon Coleman"},
+    {"espn": 4372098, "name": "Julius Welschof"},
+    {"espn": 4689088, "name": "Kilian Zierer"},
+    {"espn": 5277116, "name": "Lenny Krieg"},
+    {"espn": 4360063, "name": "Lorenz Metz"},
+    {"espn": 4567896, "name": "Paul Rubelt"}
+  ],
+  "playerNews": {"query": "\"St. Brown\" OR \"Marlin Klein\" OR \"Brandon Coleman\" OR \"Welschof\" OR \"Kilian Zierer\" OR \"Lenny Krieg\" NFL", "lang": "de-DE"}
+}
